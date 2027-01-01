@@ -19,7 +19,8 @@ dl_ver () {
     dl $ver linux x86_64
     dl $ver linux aarch64
     dl $ver osx x86_64
+    dl $ver osx aarch64
     dl $ver windows x86_64
 }
 
-dl_ver ${1:-3.5.1}
+dl_ver ${1:-3.11.1}

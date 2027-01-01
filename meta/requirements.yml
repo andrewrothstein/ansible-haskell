@@ -1,11 +1,27 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# 3.2.1
 - name: andrewrothstein.unarchivedeps
-  version: 3.0.3
+  src: https://github.com/andrewrothstein/ansible-unarchivedeps.git
+  scm: git
+  version: 4b1e024f1b31f19af3da7027b09719b6cd17cd2c
+# 2.2.1
 - name: andrewrothstein.gcc_toolbox
-  version: 2.1.0
+  src: https://github.com/andrewrothstein/ansible-gcc_toolbox.git
+  scm: git
+  version: fa8929d9505afe8f47d4eb719c826ee36baf9821
+# v3.3.1
 - name: andrewrothstein.git
-  version: v3.2.11
+  src: https://github.com/andrewrothstein/ansible-git.git
+  scm: git
+  version: 994a76ccd6012773d28ff3810a663ea0b563f172
+# v1.3.1
 - name: andrewrothstein.gpg
-  version: v1.2.5
+  src: https://github.com/andrewrothstein/ansible-gpg.git
+  scm: git
+  version: 71bddb502e188f94e8089eccf18b346dfedb7c14
+# v1.3.1
 - name: andrewrothstein.bash
-  version: v1.2.2
+  src: https://github.com/andrewrothstein/ansible-bash.git
+  scm: git
+  version: b240405f9e1ac38d3fc5f6a2656a618211ca9e13
